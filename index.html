@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Study Planner</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        
+        <header>
+            <h1>📚 Student Study Planner</h1>
+            <p>Organize your studies and achieve your goals!</p>
+        </header>
+
+     
+        <section class="dashboard">
+
+            <div class="card">
+                <h3>Total Tasks</h3>
+                <p id="totalTasks">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Completed</h3>
+                <p id="completedTasks">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Pending</h3>
+                <p id="pendingTasks">0</p>
+            </div>
+
+        </section>
+
+        <section class="progress-section">
+            <h2>Study Progress</h2>
+
+            <div class="progress-bar">
+                <div id="progress" class="progress"></div>
+            </div>
+
+            <p id="progressText">0% Completed</p>
+        </section>
+
+        <section class="form-section">
+
+            <h2>➕ Add New Study Task</h2>
+
+            <form id="taskForm">
+
+                <label>Subject Name</label>
+                <input
+                    type="text"
+                    id="subject"
+                    placeholder="Enter subject name"
+                    required
+                >
+
+                <label>Study Task</label>
+                <input
+                    type="text"
+                    id="task"
+                    placeholder="Enter study task"
+                    required
+                >
+
+                <label>Deadline</label>
+                <input
+                    type="date"
+                    id="deadline"
+                    required
+                >
+
+                <button type="submit">Add Task</button>
+
+            </form>
+
+        </section>
+
+        <section class="task-section">
+
+            <h2>📋 My Study Tasks</h2>
+
+            <div class="filters">
+
+                <button onclick="filterTasks('all')">
+                    All
+                </button>
+
+                <button onclick="filterTasks('pending')">
+                    Pending
+                </button>
+
+                <button onclick="filterTasks('completed')">
+                    Completed
+                </button>
+
+            </div>
+
+            <div id="taskList"></div>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
